@@ -25,7 +25,7 @@ payload = dict(icons=icons, exe=encode(exe), exeCRC=zlib.crc32(exe), dll=encode(
 # Include only project sources. Keep the bundle reproducible and independent of Git.
 sources = (".gitignore", "LICENSE", "README.md", "app.manifest", "app.rc", "compile.sh",
            "frame.h", "makeicon.py", "maker.js", "modes.h", "pack.py",
-           "template.html", "test.py", "window.cpp")
+           "template.html", "test.py", "window.cpp", "一键构建.py")
 archive = build/"LightDesk-v2-source.zip"
 with ZipFile(archive, "w") as bundle:
     for path in sources:
